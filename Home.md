@@ -10,10 +10,10 @@
 ## Full Alchemy Process
 
 - Crush an ingredient with a mortar and pestle. 
-  - Ingredient has "crushed" tooltip
+  - Tooltip "Crushed"
   - Maybe replace mesh with crushed version
 
-- Heat crushed ingredient in Calcinator to remove impurities
+- Heat ingredient in Calcinator to remove impurities
   - Takes time to process
   - Tooltip "Purified"
 
